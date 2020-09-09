@@ -1,12 +1,9 @@
 ### Planned, but not finalized, major updates:
 | Version | Description |
 | ------- | ----------- |
-| v2.0    | Modular UI with GTK3 and Qt Quick alternative interfaces planned |
-| v3.0    | All Qt libraries optional, if compiling the GTK3 interface |
-| v4.0    | Rewrite in Rust |
+| v2.0    | Alternative Qt Quick UI with mobile support |
+| v3.0    | All Qt libraries unrelated to UI replaced with C++ ones |
+| v4.0    | Alternative GTK interface |
+| v5.0    | Rewrite in Rust, with Qt user interface in C++ |
 
-### How it will probably end up being:
-| Version | Description |
-| ------- | ----------- |
-| v2.0    | Preparing for Rust rewrite |
-| v3.0    | Rewrite in Rust |
+*Rust version has been canceled for now, as Qt doesn't work very well with anything else other than C++*
