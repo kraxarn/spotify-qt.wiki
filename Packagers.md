@@ -1,5 +1,7 @@
 You are free to distribute the application in any form of your platform of choice. You are welcome to, but not required to, open up an issue or pull request about the new package, so I can add it to the list of supported platforms and available packages.
 
+New versions are released about every 2-4 weeks. Planned release date for each release is specified in the project for that version.
+
 ## Dependencies
 
 | Name | Purpose |
