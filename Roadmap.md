@@ -4,6 +4,6 @@
 | ~v1.0~  | "Usable" |
 | ~v2.0~  | JSON settings for future use |
 | ~v3.0~  | Qt Quick UI, CI and Qt 6 support |
-| v4.0    | All Qt libraries unrelated to UI replaced with pure C++ ones |
+| v4.0    | All Qt libraries unrelated to UI replaced with vanilla C++ ones |
 | v5.0    | Alternative GTK 3/4 and [FLTK](https://github.com/kraxarn/spotify-fltk) interface |
 | v6.0    | Single page mode, like the official client |
