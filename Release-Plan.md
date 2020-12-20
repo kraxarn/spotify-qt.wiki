@@ -1,3 +1,5 @@
+New versions are planned for release about every 2-4 weeks.
+
 | Version | Planned    | Released   |
 | ------- | ---------- | ---------- |
 | v3.3    | 2020-12-19 |            |
