@@ -1,1 +1,1 @@
-<img height="68" width="202" src="https://github.com/kraxarn/spotify-qt/blob/master/.github/img/logo.svg"/>
+spotify-qt - A lightweight Spotify client using Qt 
