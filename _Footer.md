@@ -1,2 +1,1 @@
-![spotify-qt](https://github.com/kraxarn/spotify-qt/blob/master/.github/img/logo.svg)
-
+<img height="68" width="202" src="https://github.com/kraxarn/spotify-qt/blob/master/.github/img/logo.svg"/>
