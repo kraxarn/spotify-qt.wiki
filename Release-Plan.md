@@ -1,4 +1,4 @@
-New versions are planned for release the first weekend each month.
+New versions are planned for release about every 1-2 months.
 
 | Version | Planned    | Released   |
 | ------- | ---------- | ---------- |
