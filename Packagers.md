@@ -10,7 +10,7 @@ Planned release date for each release is specified in the [release plan](https:/
 | Qt5Svg | User interface icons |
 | Qt5Network | Networking |
 
-Qt version 5.9 (Ubuntu 18.04) or newer is required (6.0 and newer is also supported).
+Qt version 5.9 (Ubuntu 18.04) or newer is required. Qt 6.0 and newer is also supported.
 
 ## Optional Dependencies
 
