@@ -9,4 +9,4 @@
 | v6.0    | Single page mode, like the official client ([#13](https://github.com/kraxarn/spotify-qt/issues/13)) | *Q1 2024* |
 | v7.0    | HTTP API for controlling from other applications | *Q1 2025* |
 
-Future release dates are a very rough estimate, and may be inaccurate.
+Future release dates are very rough estimates, and may be inaccurate.
