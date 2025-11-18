@@ -12,6 +12,6 @@
 
 Currently, no telemetry is collected by the client, and as you setup your own app, no usage information is collected, so there's no use for a privacy policy. A privacy policy will be added if a public app is ever added, or optional telemetry is added, but there are currently no plans for either of them.
 
-## Why do I need to enter username and password when starting a Spotify client?
+## Why do I need to log in to Spotify again when starting librespot?
 
-spotify-qt never receives your username or password and can only access the Web API. Actual playback from another client requires additional access that can't be received from just Web API access, thus, they need to be entered manually.
+spotify-qt and librespot are completely separate applications, using completely different Spotify APIs, and thus requires you to sign in twice. Even if they were connected, they would *probably* require different scopes and API keys for the different endpoints.
