@@ -3,7 +3,7 @@
 1. Open the [Spotify Dashboard](https://developer.spotify.com/dashboard).
 2. Create a new app with any name.
 3. Go to "Settings".
-4. Add "http://localhost:8888" to "Redirect URIs".
+4. Add "http://127.0.0.1:8888" to "Redirect URIs".
 5. Click "View client secret".
 6. Enter "Client ID" and "Client Secret" in the client in their respective fields.
 7. Click "Authenticate" and login to Spotify as usual!
