@@ -6,14 +6,14 @@ Planned release date for each release is specified in the [release plan](https:/
 
 | Name | Purpose |
 | ---- | ------- |
-| Qt5Core, Qt5Widgets, Qt5Gui | Core functionality and main user interface |
-| Qt5Svg | User interface icons |
-| Qt5Network | Networking |
+| Qt6Core, Qt6Widgets, Qt6Gui | Core functionality and main user interface |
+| Qt6Svg | User interface icons |
+| Qt6Network | Networking |
 
-Qt version 5.9 (Ubuntu 18.04) or newer is required. Qt 6.0 and newer is also supported.
+Qt version 6.0 (Ubuntu 22.04) or newer is required. Qt 5 support is deprecated as of 2025-04-28.
 
 ## Optional Dependencies
 
 | Name | Purpose |
 | ---- | ------- |
-| Qt5DBus | D-Bus MPRIS support |
+| Qt6DBus | D-Bus MPRIS support |
