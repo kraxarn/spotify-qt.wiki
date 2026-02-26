@@ -1,8 +1,10 @@
 New versions are planned for release about every 4-6 months.
 
+> [!NOTE]
+> This is no longer being updated.
+
 | Version | Planned    | Released   |
 | ------- | ---------- | ---------- |
-| v3.12   | *2023-06-22* |          |
 | v3.11   | 2023-09-23 | 2023-12-31 |
 | v3.10   | 2022-11-19 | 2023-03-25 |
 | v3.9    | 2022-04-23 | 2022-07-12 |
