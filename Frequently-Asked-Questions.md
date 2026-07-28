@@ -16,3 +16,9 @@ Currently, no telemetry is collected by the client, and as you setup your own ap
 ## Why do I need to log in to Spotify again when starting librespot?
 
 spotify-qt and librespot are completely separate applications, using completely different Spotify APIs, and thus requires you to sign in twice. Even if they were connected, they would *probably* require different scopes and API keys for the different endpoints.
+
+## Is spotify-qt dead?? It hasn't been updated in over a week???
+
+No.
+
+I consider this app to be very feature-complete, and not really requiring a lot of more work. I still very actively use it, and have a bunch of features I want to add at some point, it's just not very prioritised. I have other projects and things I want to work on too :)
